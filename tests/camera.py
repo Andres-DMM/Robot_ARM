@@ -1,3 +1,4 @@
+# frame generated is 640 x 480
 import cv2
 cap = cv2.VideoCapture(0)
 while True:
