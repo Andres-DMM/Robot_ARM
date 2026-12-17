@@ -1,6 +1,6 @@
 import serial
 from time import sleep
-arduino = serial.Serial(port="", baudrate=9600, timeout=1)
+arduino = serial.Serial(port="COM11", baudrate=9600, timeout=1)
 sleep(2)
 while True:
     state = input("Enter your state: ").strip().upper()
