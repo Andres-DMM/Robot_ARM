@@ -64,7 +64,7 @@ while True:
             if abs(servo_x - previous_anglex) > 2:
                 arduino.write(f"BASE {servo_x}\n".encode('utf-8'))
                 print(f"sent {servo_x}")
-            if abs(servo_y - previous_angley) > 2:
+            if abs(servo_y - previous_angley) > 4:
                 arduino.write(f"SHOULDER {servo_y}\n".encode('utf-8'))
                 print(f"sent {servo_y}")
             # state new current values
